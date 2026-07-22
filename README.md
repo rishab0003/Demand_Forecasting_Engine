@@ -6,32 +6,38 @@ A production-grade, end-to-end **Multi-Horizon Time-Series & Demand Forecasting 
 
 ## 🖼️ Interactive Workstation UI Gallery
 
-### 1. Demand Forecasts & Quantile Intervals ($P_{10}, P_{50}, P_{90}$)
+### 1. Demand Forecasts & Quantile Uncertainty Bands ($P_{10}, P_{50}, P_{90}$)
 ![Demand Forecasts UI](docs/screenshots/01_demand_forecasts.png)
 *Interactive multi-horizon demand forecast chart displaying historical sales volume alongside LightGBM quantile predictions ($P_{10}$ lower bound, $P_{50}$ median forecast, $P_{90}$ upper bound, and shaded $P_{10}\text{--}P_{90}$ confidence band) for Seattle Downtown Flagship + Organic Espresso Beans (1kg).*
 
 ---
 
-### 2. What-If Pricing & Revenue Simulation Sandbox
-![What-If Scenario Sandbox UI](docs/screenshots/02_scenario_sandbox.png)
+### 2. Full Dataset Macro Visualizations & Insights
+![Dataset Insights UI](docs/screenshots/02_dataset_insights.png)
+*Macro dataset analytics dashboard showcasing aggregate 3-year volume ($68.4\text{M}$ units across $547,500$ records), gross revenue ($3.07\text{B}$), Q4 peak surge index ($+168\%$), 10-store revenue distribution bar charts, 36-month seasonality area charts, and product category price elasticity breakdowns.*
+
+---
+
+### 3. What-If Pricing & Revenue Simulation Sandbox
+![What-If Scenario Sandbox UI](docs/screenshots/03_scenario_sandbox.png)
 *Interactive simulation sandbox allowing real-time price elasticity adjustments, promotional duration testing, and competitor price shifts with live demand shift % (+38.87%) and gross revenue impact calculations ($381.7k).*
 
 ---
 
-### 3. Safety Stock & Reorder Point (ROP) Optimization
-![Safety Stock & ROP UI](docs/screenshots/03_safety_stock.png)
-*Automated Reorder Point (ROP), Safety Stock Buffer ($+189\text{ units}$ at $95\%$ Service Level Target), Lead Time Demand ($1,339\text{ units}$), and Economic Order Quantity (EOQ = $1,671\text{ units}$) batch calculator.*
+### 4. Safety Stock & Reorder Point (ROP) Optimization
+![Safety Stock & ROP UI](docs/screenshots/04_safety_stock.png)
+*Automated Reorder Point (ROP = $1,528\text{ units}$), Safety Stock Buffer ($+189\text{ units}$ at $95\%$ Service Level Target), Lead Time Demand ($1,339\text{ units}$), and Economic Order Quantity (EOQ = $1,671\text{ units}$) batch calculator.*
 
 ---
 
-### 4. Seasonality & Weekly Lags Heatmap
-![Seasonality Heatmap UI](docs/screenshots/04_seasonality_heatmap.png)
+### 5. Seasonality & Weekly Lags Heatmap
+![Seasonality Heatmap UI](docs/screenshots/05_seasonality_heatmap.png)
 *Multi-frequency cyclic demand pattern heatmap extracted via Fourier sine/cosine transformations across days of the week (Saturday peak at 145% vs Tuesday trough at 88%).*
 
 ---
 
-### 5. Model Registry & Expanding-Window CV Leaderboard
-![Model Registry Leaderboard UI](docs/screenshots/05_model_registry.png)
+### 6. Model Registry & Expanding-Window CV Leaderboard
+![Model Registry Leaderboard UI](docs/screenshots/06_model_registry.png)
 *Expanding-window temporal cross-validation leaderboard comparing Tier 1 Baseline (Holt-Winters), Tier 2 LightGBM, and Tier 3 PyTorch TFT alongside global Feature Importance attribution bars.*
 
 ---
