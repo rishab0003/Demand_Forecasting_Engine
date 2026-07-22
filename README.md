@@ -7,7 +7,7 @@ A production-grade, end-to-end **Multi-Horizon Time-Series & Demand Forecasting 
 ## 🖼️ Interactive Workstation UI Gallery
 
 ### 1. Demand Forecasts & Quantile Uncertainty Bands ($P_{10}, P_{50}, P_{90}$)
-![Demand Forecasts UI](docs/screenshots/01_demand_forecasts.png)
+![Demand Forecasts UI](docs/screenshots/Bull%20Engine%20_%20Multi-Horizon%20Demand%20Forecasting%20Workstation.png)
 *Interactive multi-horizon demand forecast chart displaying historical sales volume alongside LightGBM quantile predictions ($P_{10}$ lower bound, $P_{50}$ median forecast, $P_{90}$ upper bound, and shaded $P_{10}\text{--}P_{90}$ confidence band) for Seattle Downtown Flagship + Organic Espresso Beans (1kg).*
 
 ---
