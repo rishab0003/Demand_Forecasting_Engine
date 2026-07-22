@@ -1,0 +1,26 @@
+[
+  {
+    "Model Tier":"Tier 1: Baseline (Holt-Winters)",
+    "MAPE (%)":16307483.7599999998,
+    "RMSE":496.46,
+    "MAE":349.06,
+    "R\u00b2 Score":-0.8766,
+    "Mean Pinball Loss":172.938
+  },
+  {
+    "Model Tier":"Tier 2: LightGBM (Quantile Loss)",
+    "MAPE (%)":56812546.0799999982,
+    "RMSE":204.81,
+    "MAE":128.13,
+    "R\u00b2 Score":0.6806,
+    "Mean Pinball Loss":40.847
+  },
+  {
+    "Model Tier":"Tier 3: PyTorch TFT (Deep Learning)",
+    "MAPE (%)":55899529.4900000021,
+    "RMSE":226.68,
+    "MAE":136.56,
+    "R\u00b2 Score":0.6088,
+    "Mean Pinball Loss":44.057
+  }
+]
